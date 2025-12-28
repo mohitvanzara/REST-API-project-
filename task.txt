@@ -1,0 +1,18 @@
+REST API -JSON BASED
+GET /api/users --> json data aavshe  = done
+GET /users --> html rendering karishu = done
+
+GET /api/users/1 -->get the user with id 1 = done
+GET /api/users/2 -->get the user with id 2 = done
+
+dynamic path parameter
+GET /api/users/:id -->get the user with id number = done
+:id--> variable /dynamic = done
+ 
+
+
+POST /api/users -->create a new user
+
+PATCH /api/users/id -->edit the user with id number
+
+DELETE /api/users/id -->delete the user with id number
